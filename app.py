@@ -434,9 +434,9 @@ else:
         if es:
             st.markdown(
                 """
-                Un archivo **FITS** (*Flexible Image Transport System*) es un formato habitual en astronomía. "
-                "Este laboratorio está pensado principalmente para **imágenes FITS bidimensionales** del cielo. "
-                "Puedes cargar archivos con extensión `.fits`, `.fit` o `.fts` (máximo **200 MB por archivo**).
+                Un archivo **FITS** (*Flexible Image Transport System*) es un formato habitual en astronomía.
+                Este laboratorio está pensado principalmente para **imágenes FITS bidimensionales** del cielo.
+                Puedes cargar archivos con extensión `.fits`, `.fit` o `.fts` (máximo **200 MB por archivo**).
 
 
                 **Dónde conseguir datos reales**
@@ -467,9 +467,9 @@ else:
         else:
             st.markdown(
                 """
-                A **FITS** (*Flexible Image Transport System*) file is a standard format in astronomy. "
-                "This laboratory is primarily designed for **two-dimensional astronomical FITS images**. "
-                "You can upload `.fits`, `.fit` or `.fts` files (maximum **200 MB per file**).
+                A **FITS** (*Flexible Image Transport System*) file is a standard format in astronomy.
+                This laboratory is primarily designed for **two-dimensional astronomical FITS images**.
+                You can upload `.fits`, `.fit` or `.fts` files (maximum **200 MB per file**).
 
 
                 **Where to get real data**
