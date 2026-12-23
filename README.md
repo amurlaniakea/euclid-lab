@@ -4,6 +4,7 @@
 # 🌌 euclid-lab
 ### Exploring the dark Universe with ESA's Euclid mission
 
+<p><strong><a href="https://amurlaniakea.github.io/euclid-lab/">🌌 Galería / Gallery / Galerie: https://amurlaniakea.github.io/euclid-lab/</a></strong></p>
 <p><strong><a href="https://euclid-lab.streamlit.app/">🚀 Live Demo: https://euclid-lab.streamlit.app/</a></strong></p>
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
